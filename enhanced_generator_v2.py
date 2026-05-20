@@ -39,9 +39,9 @@ requests.packages.urllib3.disable_warnings(InsecureRequestWarning)
 # КОНФИГУРАЦИЯ
 # ─────────────────────────────────────────────────────────────────────────────
 
-mgmt_ip    = "localhost:3663"
-mgmt_login = "semennikovi"
-mgmt_pass  = "Wilcome5%"
+mgmt_ip    = "192.168.20.1"
+mgmt_login = "admin"
+mgmt_pass  = "admin123"
 groupe_name = "generator"
 obj_num    = 20          # количество IP-объектов и сервисов при --mode ip/service
 
